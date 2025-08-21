@@ -1,0 +1,20 @@
+<div class="card overflow-hidden rounded border shadow-md group/card">
+  <img
+    [src]="product.imageCover"
+    height="200px"
+    class="w-full"
+    [alt]="product.title"
+  />
+  <h3>{{ product.category.name }}</h3>
+  <h4 class="line-clamp-1">{{ product.title }}</h4>
+  <div class="flex items-center justify-between">
+    <span>{{ product.price }}EGP</span>
+    <span
+      ><i class="fas fa-star text-yellow-500"></i
+      >{{ product.ratingsAverage }}</span
+    >
+  </div>
+  <button class="btn translate-y-[120%] group-hover/card:translate-y-0">
+    Add To Cart
+  </button>
+</div>
